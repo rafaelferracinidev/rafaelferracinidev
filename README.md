@@ -2,9 +2,9 @@
 
 Desenvolvedor **Python** focado em **APIs REST, automação de processos e integração de sistemas**. Antes da tecnologia, foram mais de 8 anos em **cobrança e compra de créditos judiciais**, e é desse tipo de operação que vêm os problemas que gosto de automatizar.
 
-🎓 Análise e Desenvolvimento de Sistemas, **Impacta** (conclusão dez/2026)
-🔎 Buscando: **estágio, trainee ou vaga júnior** em desenvolvimento, suporte ou automação
-📍 São Bernardo do Campo, SP · presencial, híbrido ou remoto
+- 🎓 Análise e Desenvolvimento de Sistemas, **Impacta** (conclusão dez/2026)
+- 🔎 Buscando: **estágio, trainee ou vaga júnior** em desenvolvimento, suporte ou automação
+- 📍 São Bernardo do Campo, SP · presencial, híbrido ou remoto
 
 #### 🛠️ Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
